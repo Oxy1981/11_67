@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Основи веб-дизайну та юзабіліті (UX/UI)</title>
+<meta name="claude:search" content="Навчальний інтерактив для 11 класу з веб-дизайну: UX і UI, юзабіліті, ергономіка, колористика, типографіка. Містить теорію, тренажер, тест із 10 завдань і підсумкову оцінку за 12-бальною шкалою.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--tx:#1e293b;--mut:#64748b;--ac:#4f46e5;--acx:#fff;--ok:#16a34a;--bad:#dc2626;--bd:#e2e8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f172a;--card:#1e293b;--tx:#e2e8f0;--mut:#94a3b8;--ac:#818cf8;--acx:#0f172a;--ok:#4ade80;--bad:#f87171;--bd:#334155}}
+:root[data-theme="dark"]{--bg:#0f172a;--card:#1e293b;--tx:#e2e8f0;--mut:#94a3b8;--ac:#818cf8;--acx:#0f172a;--ok:#4ade80;--bad:#f87171;--bd:#334155}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:1.6rem;margin:.3em 0}h2{font-size:1.25rem;margin:.2em 0 .6em}h3{font-size:1.05rem;margin:.8em 0 .3em}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;z-index:5}
+nav button,.btn{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:8px;font:inherit;cursor:pointer}
+nav button.on,.btn{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin:12px 0}
+section{display:none}section.on{display:block}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.row>span{flex:1 1 220px}
+select,input[type=text],input[type=number]{font:inherit;padding:6px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--tx)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}.mut{color:var(--mut);font-size:.9rem}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--bd);margin:2px}
+.bar{display:flex;height:26px;border-radius:6px;overflow:hidden;margin:8px 0;font-size:.8rem;color:#fff}
+.bar div{display:flex;align-items:center;justify-content:center}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--bd);padding:6px 8px;text-align:left}
+.pre{background:#fff;color:#1e293b;border:1px solid var(--bd);border-radius:8px;padding:12px;margin:8px 0;overflow:auto}
+label.o{display:block;margin:3px 0;cursor:pointer}
+.big{font-size:2.4rem;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<h1>🎨 Основи веб-дизайну та юзабіліті (UX/UI)</h1>
+<p class="mut">11 клас · Кольорові гами, типографіка та ергономіка сайту · Тренажер — 4 бали, тест — 8 балів (разом 12)</p>
+<nav id="nav"></nav>
+
+<section id="s0" class="on">
+<div class="card"><h2>3.1. UX, UI, юзабіліті та ергономіка</h2>
+<p><b>Вебдизайн</b> — проєктування вебінтерфейсів, що поєднує художні, технологічні та психологічні аспекти.</p>
+<table><tr><th>UX (досвід)</th><th>UI (інтерфейс)</th></tr>
+<tr><td>«Скелет» і логіка: структура, зручний пошук інформації, заповнення форм, мета без зайвих кліків</td><td>«Одяг»: палітра, шрифти, форма кнопок, іконки, відступи, мікроанімації</td></tr></table>
+<p><b>Формула успіху:</b> гарний UI без UX — красива обгортка без змісту; хороший UX без UI — зручний, але непривабливий інструмент.</p>
+<h3>Юзабіліті — простота, швидкість і безпомилковість взаємодії без навчання</h3>
+<ul><li><b>Зрозуміла навігація:</b> «хлібні крихти», підсвічування активного пункту, логотип; у меню 5–7 основних пунктів.</li>
+<li><b>Передбачуваність:</b> кнопки схожі на кнопки, посилання виділені, небезпечні дії («Видалити») потребують підтвердження.</li>
+<li><b>Швидкість:</b> користувач не чекатиме завантаження понад 3–5 секунд.</li></ul>
+<h3>Ергономіка</h3>
+<p>Пристосування інтерфейсу до психофізіології людини (око, кут зору, сприйняття форм і кольорів).</p>
+<ul><li><b>F-патерн</b> — текстові сторінки (блоги, новини): верхня горизонталь → коротша нижче → вниз уздовж лівого краю.</li>
+<li><b>Z-патерн</b> — лендінги з невеликою кількістю тексту: лівий верх (логотип) → правий верх (меню/кнопка) → діагональ у лівий низ → правий низ (цільова дія).</li>
+<li><b>«Повітря» (whitespace)</b> — вільний простір: групує елементи, полегшує сприйняття, знижує втому очей.</li></ul></div>
+
+<div class="card"><h2>3.2. Колористика</h2>
+<ul><li><b>Синій</b> — довіра, надійність (банки, IT). <b>Зелений</b> — спокій, здоров’я, успішна дія. <b>Червоний/помаранчевий</b> — енергія, терміновість, акції, помилка. <b>Чорний/графіт</b> — преміальність, мінімалізм.</li></ul>
+<p><b>Схеми гармонії (коло Іттена):</b> монохромна (відтінки одного кольору); аналогова (2–3 сусідні кольори); комплементарна (протилежні — для CTA-кнопок); тріада (три рівновіддалені).</p>
+<p><b>Правило 60–30–10:</b></p>
+<div class="bar"><div style="width:60%;background:#64748b">60% фон</div><div style="width:30%;background:#4f46e5">30% додатковий</div><div style="width:10%;background:#f97316">10%</div></div>
+<p>10% — акцент: кнопки «Купити», «Зареєструватися», бейджі.</p>
+<p><b>Контраст (WCAG):</b> темний текст на світлому читається найкраще (напр., #1E293B на #F8FAFC). Уникайте чистого #000 на #FFF у великих обсягах — мерехтіння в очах.</p></div>
+
+<div class="card"><h2>3.3. Вебтипографіка</h2>
+<ul><li><b>Serif</b> (Times New Roman, Georgia) — класика, преса; засічки тримають рядок.</li>
+<li><b>Sans-serif</b> (Inter, Roboto, Montserrat, Open Sans, Arial) — стандарт сучасного вебу.</li>
+<li><b>Monospace</b> (Courier New, Fira Code) — код, технічні дані.</li>
+<li><b>Decorative/Handwritten</b> (Pacifico, Lobster) — лише логотипи й короткі заголовки (1–3 слова).</li></ul>
+<h3>Золоті правила</h3>
+<ul><li><b>2 шрифти</b> максимум (або одна гарнітура з різною насиченістю).</li>
+<li><b>Ієрархія:</b> h1 — 32–48 px, h2 — 24–32 px, p — 16–18 px.</li>
+<li><b>line-height:</b> 1.4–1.6 від розміру шрифту.</li>
+<li><b>Довжина рядка:</b> 50–75 символів.</li>
+<li><b>Вирівнювання:</b> основний текст — по лівому краю; justify дає «дірки», center — лише короткі заголовки.</li></ul></div>
+</section>
+
+<section id="s1"><div class="card"><h2>Тренажер (4 завдання × 1 бал)</h2><p class="mut">Виконайте кожне завдання й натисніть «Перевірити». Бал за завдання — лише за повністю правильну відповідь.</p></div><div id="tr"></div></section>
+
+<section id="s2"><div class="card"><h2>Тест (10 завдань, 8 балів)</h2><p class="mut">Різні типи завдань: один варіант, кілька варіантів, правда/хибність, відповідність, введення відповіді.</p></div><div id="qs"></div><button class="btn" id="sub">Завершити тест</button> <span id="tres"></span></section>
+
+<section id="s3"><div class="card" id="grade"></div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const tabs=['📖 Теорія','🛠 Тренажер','📝 Тест','🏆 Оцінка'];
+const sc={tr:0,te:0,trDone:{},teDone:false};
+tabs.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>go(i);$('#nav').appendChild(b)});
+function go(i){document.querySelectorAll('section').forEach((s,j)=>s.classList.toggle('on',i===j));document.querySelectorAll('nav button').forEach((b,j)=>b.classList.toggle('on',i===j));if(i===3)showGrade();window.scrollTo(0,0)}
+go(0);
+const sel=(opts,id)=>`<select id="${id}"><option value="">— оберіть —</option>${opts.map(o=>`<option>${o}</option>`).join('')}</select>`;
+
+// ---- Тренажер ----
+const TR=[
+{t:'1. UX чи UI? Визначте, до чого належить кожна властивість.',o:['UX','UI'],r:[['Логічна структура сайту','UX'],['Кольорова палітра','UI'],['Знайти інформацію без зайвих кліків','UX'],['Форма кнопок та іконки','UI'],['Мікроанімації','UI']]},
+{t:'2. Правило 60–30–10: яку частку займає кожен елемент?',o:['60%','30%','10%'],r:[['Основний фон сторінки','60%'],['Картки товарів і меню','30%'],['Кнопка «Купити»','10%']]},
+{t:'3. Психологія кольору: який колір найкраще підходить?',o:['Синій','Зелений','Червоний/помаранчевий','Чорний/графіт'],r:[['Сайт банку (довіра)','Синій'],['Повідомлення «Оплату підтверджено»','Зелений'],['Банер «Розпродаж −50%»','Червоний/помаранчевий'],['Преміальний мінімалістичний бренд','Чорний/графіт']]},
+];
+const tr=$('#tr');
+TR.forEach((q,k)=>{const d=document.createElement('div');d.className='card';
+d.innerHTML=`<h3>${q.t}</h3>`+q.r.map((r,i)=>`<div class="row"><span>${r[0]}</span>${sel(q.o,`t${k}_${i}`)}</div>`).join('')+`<button class="btn" onclick="chk(${k})">Перевірити</button> <span id="tm${k}"></span>`;tr.appendChild(d)});
+function chk(k){const q=TR[k];let ok=true;q.r.forEach((r,i)=>{const e=$(`#t${k}_${i}`);const g=e.value===r[1];if(!g)ok=false;e.style.borderColor=g?'var(--ok)':'var(--bad)'});
+sc.trDone[k]=ok?1:0;$('#tm'+k).innerHTML=ok?'<span class="ok">✔ Вірно! +1 бал</span>':'<span class="bad">✘ Є помилки — виправте й перевірте ще раз.</span>';upTr()}
+// Завдання 4: типографіка
+const d4=document.createElement('div');d4.className='card';
+d4.innerHTML=`<h3>4. Типографіка: налаштуйте читабельний абзац</h3><p class="mut">Підберіть розмір шрифту, інтерліньяж і довжину рядка за золотими правилами.</p>
+<div class="row"><span>Розмір: <b id="v1">12</b> px</span><input type="range" id="r1" min="10" max="28" value="12"></div>
+<div class="row"><span>Інтерліньяж: <b id="v2">1.0</b></span><input type="range" id="r2" min="1" max="2.2" step="0.1" value="1"></div>
+<div class="row"><span>Довжина рядка: <b id="v3">110</b> символів</span><input type="range" id="r3" min="30" max="120" value="110"></div>
+<div class="pre" id="pv">Гарна типографіка робить текст зручним для читання: правильний розмір, достатній інтерліньяж і помірна довжина рядка допомагають оку не губити початок наступного рядка. Користувач швидше засвоює інформацію та менше втомлюється, коли текст оформлено за правилами вебтипографіки.</div>
+<button class="btn" onclick="chk4()">Перевірити</button> <span id="tm3"></span>`;tr.appendChild(d4);
+function upPv(){const a=+$('#r1').value,b=+$('#r2').value,c=+$('#r3').value;$('#v1').textContent=a;$('#v2').textContent=b.toFixed(1);$('#v3').textContent=c;const p=$('#pv');p.style.fontSize=a+'px';p.style.lineHeight=b;p.style.maxWidth=c+'ch'}
+['r1','r2','r3'].forEach(i=>$('#'+i).oninput=upPv);upPv();
+function chk4(){const a=+$('#r1').value,b=+$('#r2').value,c=+$('#r3').value;const e=[];
+if(a<16||a>18)e.push('розмір основного тексту має бути 16–18 px');
+if(b<1.4||b>1.6)e.push('line-height має бути 1.4–1.6');
+if(c<50||c>75)e.push('довжина рядка — 50–75 символів');
+sc.trDone[3]=e.length?0:1;$('#tm3').innerHTML=e.length?`<span class="bad">✘ Виправте: ${e.join('; ')}.</span>`:'<span class="ok">✔ Ідеально читабельно! +1 бал</span>';upTr()}
+function upTr(){sc.tr=Object.values(sc.trDone).reduce((a,b)=>a+b,0)}
+
+// ---- Тест ----
+const Q=[
+{t:'single',p:1,q:'Що відповідає за «скелет» і логіку сайту?',o:['UI','UX','Інтерліньяж','Палітра'],a:1,e:'UX — це структура й логіка роботи сайту.'},
+{t:'tf',p:.5,q:'Чисто чорний (#000) на чисто білому (#FFF) рекомендовано для великих обсягів тексту.',a:false,e:'Надвисокий контраст може викликати мерехтіння; краще, наприклад, #1E293B на #F8FAFC.'},
+{t:'multi',p:1,q:'Оберіть усі ключові принципи юзабіліті:',o:['Зрозуміла навігація','Передбачуваність елементів','Максимум анімацій на кожній сторінці','Швидке завантаження','15 пунктів у головному меню'],a:[0,1,3],e:'У меню бажано 5–7 пунктів, а анімації не є принципом юзабіліті.'},
+{t:'match',p:1,q:'Зіставте поняття з описом:',o:['Блоги, новини','Лендінг із малою кількістю тексту','Групує елементи й знижує втому очей'],r:[['F-патерн',0],['Z-патерн',1],['Whitespace («повітря»)',2]],e:'F — текстові сторінки, Z — лендінги, whitespace — вільний простір.'},
+{t:'single',p:1,q:'Яка схема гармонії ідеально підходить для виділення акцентних CTA-кнопок?',o:['Монохромна','Аналогова','Комплементарна','Жодна'],a:2,e:'Протилежні кольори (синій + помаранчевий) створюють сильний контраст.'},
+{t:'num',p:.5,q:'Яку частку (у %) за правилом 60–30–10 займає акцентний колір?',a:10,e:'Акцент — 10%: кнопки, бейджі.'},
+{t:'text',p:.5,q:'Моноширинні шрифти (Courier New, Fira Code) використовують для фрагментів … (одне-два слова)',a:['коду','програмного коду','код'],e:'Monospace — код і технічні дані.'},
+{t:'single',p:1,q:'Яка оптимальна висота рядка (line-height) для основного тексту?',o:['1.0','1.4–1.6','2.5–3.0','Не має значення'],a:1,e:'1.4–1.6 від розміру шрифту, щоб рядки не злипалися.'},
+{t:'multi',p:1,q:'Які шрифти підходять для основного тексту?',o:['Inter','Pacifico','Open Sans','Lobster','Roboto'],a:[0,2,4],e:'Pacifico і Lobster — декоративні, лише для логотипів і коротких заголовків.'},
+{t:'single',p:.5,q:'Як слід вирівнювати основний текст на вебсторінці?',o:['По ширині (justify)','По центру','По лівому краю','По правому краю'],a:2,e:'Justify створює «дірки» між словами, center — лише для коротких заголовків.'}
+];
+const qs=$('#qs');
+Q.forEach((q,i)=>{const d=document.createElement('div');d.className='card';let h=`<b>${i+1}.</b> ${q.q} <span class="pill">${q.p} б.</span><div style="margin-top:6px">`;
+if(q.t==='single')h+=q.o.map((o,j)=>`<label class="o"><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join('');
+if(q.t==='tf')h+=['Правда','Хибність'].map((o,j)=>`<label class="o"><input type="radio" name="q${i}" value="${j?0:1}"> ${o}</label>`).join('');
+if(q.t==='multi')h+=q.o.map((o,j)=>`<label class="o"><input type="checkbox" name="q${i}" value="${j}"> ${o}</label>`).join('');
+if(q.t==='match')h+=q.r.map((r,j)=>`<div class="row"><span>${r[0]}</span>${sel(q.o,`m${i}_${j}`)}</div>`).join('');
+if(q.t==='num')h+=`<input type="number" id="n${i}">`;
+if(q.t==='text')h+=`<input type="text" id="n${i}" placeholder="відповідь">`;
+d.innerHTML=h+`</div><div id="f${i}" style="margin-top:6px"></div>`;qs.appendChild(d)});
+$('#sub').onclick=()=>{if(sc.teDone)return;sc.teDone=true;let tot=0;
+Q.forEach((q,i)=>{let ok=false;
+if(q.t==='single'){const c=document.querySelector(`input[name=q${i}]:checked`);ok=c&&+c.value===q.a}
+if(q.t==='tf'){const c=document.querySelector(`input[name=q${i}]:checked`);ok=c&&(+c.value===1)===q.a}
+if(q.t==='multi'){const v=[...document.querySelectorAll(`input[name=q${i}]:checked`)].map(x=>+x.value).sort().join();ok=v===q.a.join()}
+if(q.t==='match')ok=q.r.every((r,j)=>$(`#m${i}_${j}`).value===q.o[r[1]]);
+if(q.t==='num')ok=+$(`#n${i}`).value===q.a&&$(`#n${i}`).value!=='';
+if(q.t==='text')ok=q.a.includes($(`#n${i}`).value.trim().toLowerCase());
+if(ok)tot+=q.p;
+$('#f'+i).innerHTML=ok?`<span class="ok">✔ Вірно (+${q.p})</span> <span class="mut">${q.e}</span>`:`<span class="bad">✘ Невірно (0)</span> <span class="mut">${q.e}</span>`});
+sc.te=tot;$('#tres').innerHTML=`<b>Результат: ${tot} з 8</b>`;$('#sub').disabled=true};
+
+// ---- Оцінка ----
+function showGrade(){const tot=sc.tr+sc.te;const g=Math.min(12,Math.round(tot));
+const m=g>=10?'Відмінно! Ви впевнено володієте основами веб-дизайну.':g>=7?'Добре! Повторіть окремі правила й спробуйте ще.':g>=4?'Задовільно. Перегляньте теорію та пройдіть тренажер ще раз.':'Потрібно повторити тему: почніть із розділу «Теорія».';
+$('#grade').innerHTML=`<h2>Підсумок</h2><table><tr><th>Розділ</th><th>Бали</th></tr><tr><td>Тренажер</td><td>${sc.tr} з 4</td></tr><tr><td>Тест</td><td>${sc.teDone?sc.te:'не пройдено'} ${sc.teDone?'з 8':''}</td></tr><tr><td><b>Разом</b></td><td><b>${tot} з 12</b></td></tr></table><p class="big">${g} / 12</p><p>${m}</p>${sc.teDone?'':'<p class="mut">Завершіть тест, щоб отримати остаточну оцінку.</p>'}<button class="btn" onclick="location.reload()">Пройти ще раз</button>`}
+</script>
+</body>
+</html>
